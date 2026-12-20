@@ -16,6 +16,8 @@
 
 ## Design
 
+- [design/epoch-03-large-moe-expert-residency.md](design/epoch-03-large-moe-expert-residency.md): Epoch 03 plan for large-MoE expert residency, streaming and Mistral Nano.
+- [design/epoch-03-agent-briefs.md](design/epoch-03-agent-briefs.md), [design/epoch-03-qa-gate.md](design/epoch-03-qa-gate.md), [design/epoch-03-agent-escalation.md](design/epoch-03-agent-escalation.md): execution briefs, independent QA gates and escalation rules.
 - [design/harness-app.md](design/harness-app.md): Code mode, the in-browser coding agent.
 - [design/harness-light.md](design/harness-light.md): making Code mode lighter and sturdier, from small-model harnesses.
 
