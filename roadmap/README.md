@@ -21,6 +21,7 @@ When an issue is filed, it gets the `area:` label of the section it sits in here
 
 ## Inference
 
+- **P2** Large-MoE expert residency and streaming: validate Mistral Nano against Pooled's existing MoE engine, then evaluate exact local expert caching/prefetch before remote expert placement. [32](32-large-moe-expert-residency.md)
 - **P0** Split MoE room ends answers mid-call around 200 tokens: make a 2 and 3 device MoE room match solo, starting from the open batched-prefill mismatch. [31](31-moe-split-correctness.md) ([#68](https://github.com/Nehanth/pooled/issues/68))
 - **P1** Persist room checkpoints to OPFS so a reload resumes with the conversation reused instead of re-prefilled. [30](30-long-context-and-sessions.md) ([#69](https://github.com/Nehanth/pooled/issues/69))
 - **P1** Tokenizer check against llama.cpp: the pre-tokenizer uses GPT-2's split, not Qwen's, which can change prompt tokens for code and newlines. ([#70](https://github.com/Nehanth/pooled/issues/70))
